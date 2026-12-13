@@ -2,7 +2,10 @@
 # jemdoc: title{Research}
 
 == Working Papers
-
+- An RVE-based FiLM-conditioned multimodal framework for elastic modulus prediction of short fiber composites. \n
+  Zhongfeng Xu, *Junfeng Chen*, Xi Shen, Yiu Wing Mai. \n
+  /submitted/ 2026. \n
+   \[[https://arxiv.org/abs/2610.32299 Paper]\]
 - CoPiT: A conditional Position-induced Transformer for aerodynamic field prediction on unstructured meshes. \n
   *Junfeng Chen*, Yongchen Fan, Zhonghua Qiao, Kailiang Wu. \n
   /submitted/ 2026. \n
